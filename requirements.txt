@@ -1,0 +1,8 @@
+duckdb>=1.0.0
+openai
+streamlit
+plotly
+python-dotenv
+python-docx
+requests
+pytest

@@ -1,0 +1,57 @@
+# ── Secrets & API keys ────────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials.json
+*credentials*.json
+
+# ── Data files (regenerate locally; do not push) ─────────────────────────────
+# All CSVs — includes multi-GB production buckets and local demo data.
+# Reviewers: python generate_demo_data.py && python setup_database.py
+*.csv
+
+# Generated database & parquet (rebuilt by setup_database.py)
+db/
+parquet/
+
+# ── Internal / submission-prep docs (not needed in public repo) ────────────────
+PUBLIC_PUSH.md
+DEMO_SCRIPT.md
+VIDEO_SCRIPT_ENGINEER.md
+
+# ── Python ───────────────────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ── OS & editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.code-workspace
+
+# ── Misc artifacts ────────────────────────────────────────────────────────────
+*.docx
+*.log
+*.tmp
